@@ -1,0 +1,11 @@
+numpy
+pandas
+flask 
+pymysql
+scikit-learn
+joblib
+sqlalchemy
+fastapi
+pathlib
+uvicorn
+pytest
